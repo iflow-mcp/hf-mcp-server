@@ -1,5 +1,5 @@
 {
-	"name": "@llmindset/hf-mcp-server",
+	"name": "@iflow-mcp/hf-mcp-server",
 	"version": "0.2.56",
 	"description": "Official Hugging Face MCP Server",
 	"type": "module",
